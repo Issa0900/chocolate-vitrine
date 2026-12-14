@@ -1,0 +1,30 @@
+{
+  "brand": "CHOCOLATÉ",
+  "styleReference": "Apple — Midnight Endurance Instrument",
+  "theme": "dark",
+  "colors": {
+    "polarWhite": "#f5f5f7",
+    "absoluteBlack": "#000000",
+    "carbon": "#111111",
+    "white": "#ffffff",
+    "graphite": "#1d1d1f",
+    "steel": "#86868b",
+    "dividerGray": "#6e6e73",
+    "controlCharcoal": "#333336",
+    "glyphSilver": "#cccccc",
+    "batteryGreen": "#00d959",
+    "linkBlue": "#0066cc",
+    "purchaseBlue": "#0071e3",
+    "launchOrange": "#ff791b",
+    "newOrange": "#b64400",
+    "emberBlack": "#311400"
+  },
+  "radii": {
+    "cards": "28px",
+    "mediaTiles": "28px",
+    "selectorChips": "36px",
+    "buttons": "980px",
+    "inputs": "980px",
+    "badges": "5px"
+  }
+}
