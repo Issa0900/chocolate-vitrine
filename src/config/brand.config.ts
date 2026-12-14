@@ -132,7 +132,7 @@ export const BRAND_CONFIG = {
       id: "dos-signature",
       title: "Signature dos Côte d'Ivoire",
       summary:
-        "Inscription CÔTE D'IVOIRE nette aux épaules présente des deux côtés, pour une identité complète quelle que soit la face portée.",
+        "Dos intégralement uni et lisse, sans bandes ni découpes superflues, signé uniquement par l'inscription blanche arquée CÔTE D'IVOIRE aux épaules sur chaque face.",
       image: "/images/editorial/campaign-back-ivory.jpg",
       imageAlt: "Vue dos de la veste avec le marquage CÔTE D'IVOIRE",
       fitMode: "cover",
@@ -175,9 +175,9 @@ export const BRAND_CONFIG = {
     },
     {
       id: "gal-back",
-      tag: "Dos",
+      tag: "Dos uni",
       title: "Marquage Côte d'Ivoire",
-      caption: "Identité complète gravée sur les deux côtés.",
+      caption: "Dos épuré et uni signé CÔTE D'IVOIRE en blanc sur chaque face.",
       image: "/images/editorial/campaign-back-ivory.jpg",
       face: "vert",
     },
